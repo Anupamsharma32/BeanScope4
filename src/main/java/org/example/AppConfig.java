@@ -9,13 +9,5 @@ import org.springframework.context.annotation.Configuration;
 @ComponentScan
 public class AppConfig {
 
-    @Bean
-    public OrderService getOrder1(){
-        return new OrderService();
-    }
 
-    @Bean
-    public OrderService getOrder2(){
-        return new OrderService();
-    }
 }
