@@ -8,9 +8,5 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
     public static void main(String[] args) {
           ApplicationContext applicationContext=new AnnotationConfigApplicationContext(AppConfig.class);
-          OrderService orderService=applicationContext.getBean(OrderService.class);
-          OrderService orderService1=applicationContext.getBean(OrderService.class);
-          System.out.println(orderService==orderService1);
-
     }
 }
